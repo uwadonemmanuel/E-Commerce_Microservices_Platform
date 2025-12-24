@@ -1,0 +1,29 @@
+{
+  "name": "ecommerce-microservices",
+  "version": "1.0.0",
+  "description": "E-Commerce Microservices Platform",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd api-gateway && npm install && cd ../product-service && npm install && cd ../order-service && npm install && cd ../payment-service && npm install && cd ../user-service && npm install && cd ../notification-service && npm install",
+    "dev:gateway": "cd api-gateway && npm run dev",
+    "dev:product": "cd product-service && npm run dev",
+    "dev:order": "cd order-service && npm run dev",
+    "dev:payment": "cd payment-service && npm run dev",
+    "dev:user": "cd user-service && npm run dev",
+    "dev:notification": "cd notification-service && npm run dev",
+    "test:all": "npm run test --workspaces",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  },
+  "keywords": [
+    "microservices",
+    "ecommerce",
+    "nodejs",
+    "docker"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
+
